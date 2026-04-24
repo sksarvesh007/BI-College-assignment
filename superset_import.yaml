@@ -1,0 +1,5 @@
+databases:
+  - database_name: bi_assignment
+    sqlalchemy_uri: sqlite:////Users/sachin/projects/bi-assignment/bi_assignment.db
+    driver: sqlite
+    extra: "{}"

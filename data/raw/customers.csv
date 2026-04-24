@@ -1,0 +1,21 @@
+customer_id,customer_name,segment,age,city,country
+1,John Smith,Enterprise,42,New York,USA
+2,Jane Doe,SMB,28,Los Angeles,USA
+3,Bob Johnson,Enterprise,48,Chicago,USA
+4,Alice Williams,Consumer,22,Toronto,Canada
+5,Charlie Brown,SMB,38,Vancouver,Canada
+6,Diana Prince,Enterprise,32,London,UK
+7,Edward King,Consumer,52,Manchester,UK
+8,Fiona Green,SMB,35,Berlin,Germany
+9,George Wilson,Enterprise,29,Munich,Germany
+10,Hannah White,Consumer,21,Paris,France
+11,Ian Black,SMB,45,Lyon,France
+12,Julia Roberts,Enterprise,38,Tokyo,Japan
+13,Kevin Lee,Consumer,26,Osaka,Japan
+14,Laura Chen,SMB,23,Sydney,Australia
+15,Michael Tan,Enterprise,50,Melbourne,Australia
+16,Nina Patel,Consumer,36,Singapore,Singapore
+17,Omar Khan,SMB,27,Singapore,Singapore
+18,Paula Garcia,Enterprise,47,Madrid,Spain
+19,Quinn Davis,Consumer,19,Barcelona,Spain
+20,Rachel Kim,SMB,33,Seoul,South Korea

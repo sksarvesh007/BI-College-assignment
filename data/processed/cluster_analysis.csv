@@ -1,0 +1,5 @@
+cluster,customer_count,avg_recency_days,avg_frequency,avg_monetary,segment_name
+0,5,6.0,6.0,1823.91,Occasional Buyers
+1,7,24.0,6.0,1257.05,Occasional Buyers
+2,4,43.5,6.0,7754.9,High Value - At Risk
+3,4,49.5,6.0,2329.9,Occasional Buyers

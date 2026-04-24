@@ -1,0 +1,21 @@
+product_id,product_name,category,subcategory,unit_price
+1,Laptop Pro 15,Electronics,Laptops,1299.99
+2,Laptop Air 13,Electronics,Laptops,999.99
+3,Desktop Workstation,Electronics,Desktops,1599.99
+4,Wireless Mouse,Accessories,Input Devices,49.99
+5,Mechanical Keyboard,Accessories,Input Devices,129.99
+6,27" Monitor 4K,Electronics,Monitors,399.99
+7,USB-C Hub,Accessories,Cables & Adapters,79.99
+8,Webcam HD,Accessories,Audio/Video,89.99
+9,Noise Cancelling Headphones,Audio,Headphones,299.99
+10,Bluetooth Speaker,Audio,Speakers,149.99
+11,Smart Watch,Wearables,Smart Watches,349.99
+12,Fitness Tracker,Wearables,Fitness Bands,99.99
+13,Wireless Earbuds,Audio,Earbuds,199.99
+14,External SSD 1TB,Storage,External Drives,179.99
+15,External HDD 2TB,Storage,External Drives,89.99
+16,Router WiFi 6,Networking,Routers,199.99
+17,Network Switch 8-Port,Networking,Switches,79.99
+18,Gaming Mouse,Accessories,Input Devices,79.99
+19,Gaming Keyboard,Accessories,Input Devices,149.99
+20,Curved Monitor 34",Electronics,Monitors,599.99
